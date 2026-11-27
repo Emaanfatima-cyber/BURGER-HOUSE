@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aurum Burger House</title>
+<meta name="description" content="Hand-smashed beef, brioche baked at dawn, cheese melted to gold. Aurum Burger House.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <a class="wordmark" href="#top" aria-label="Aurum Burger House, top of page">Aurum</a>
+  <nav aria-label="Main">
+    <a href="#layers">The build</a>
+    <a href="#menu">Menu</a>
+    <a href="#craft">Craft</a>
+    <a href="#visit">Visit</a>
+  </nav>
+  <a class="btn btn--sm" href="#visit">Order now</a>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <h1 id="hero-title" class="hero__title">
+      <span class="hero__l">Stacked</span>
+      <span class="hero__r">in gold</span>
+    </h1>
+
+    <video class="hero__video" id="heroVideo" muted playsinline autoplay preload="auto" poster="assets/poster.jpg" aria-label="A burger assembling itself in mid-air: bun, lettuce, onion, tomato, cheese, patty">
+      <source src="assets/burger.mp4" type="video/mp4">
+    </video>
+
+    <p class="hero__copy">Hand-smashed beef, brioche baked at dawn, cheese melted until it runs.</p>
+    <div class="hero__cta">
+      <a class="btn" href="#visit">Order now</a>
+      <a class="link" href="#menu">See the menu</a>
+    </div>
+  </section>
+
+  <!-- SCROLL-SCRUBBED BUILD -->
+  <section class="layers" id="layers" aria-labelledby="layers-title">
+    <div class="layers__pin">
+      <div class="layers__stage">
+        <canvas class="layers__video" id="scrubCanvas" width="1100" height="619" role="img" aria-label="The burger assembling layer by layer as you scroll"></canvas>
+      </div>
+      <div class="layers__text">
+        <h2 id="layers-title" class="h2">Five layers.<br>One bite.</h2>
+        <ol class="layers__list" id="layerList">
+          <li class="is-active"><strong>Sesame brioche</strong><span>Baked at 5 am, toasted in beef fat.</span></li>
+          <li><strong>Crisp greens, onion, tomato</strong><span>Cut to order, never held.</span></li>
+          <li><strong>Aged cheddar</strong><span>Melted under a dome until it slides.</span></li>
+          <li><strong>Smashed beef patty</strong><span>Two thin patties, seared hard for a dark crust.</span></li>
+          <li><strong>House sauce on a toasted base</strong><span>Smoked, sharp, a little sweet.</span></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section class="menu" id="menu" aria-labelledby="menu-title">
+    <div class="wrap">
+      <h2 id="menu-title" class="h2 menu__head">The menu</h2>
+      <ul class="menu__list">
+        <li>
+          <div>
+            <h3>The Aurum</h3>
+            <p>Double smash, aged cheddar, tomato, red onion, crisp greens, house sauce.</p>
+          </div>
+          <span class="price">Rs 1,490</span>
+        </li>
+        <li>
+          <div>
+            <h3>Black Smash</h3>
+            <p>Charcoal brioche, double beef, smoked cheese, pickled onion, burnt-chilli mayo.</p>
+          </div>
+          <span class="price">Rs 1,590</span>
+        </li>
+        <li>
+          <div>
+            <h3>Truffle Noir</h3>
+            <p>Single patty, truffle cream, caramelised onion, swiss, roasted garlic aioli.</p>
+          </div>
+          <span class="price">Rs 1,790</span>
+        </li>
+        <li>
+          <div>
+            <h3>Midnight Chicken</h3>
+            <p>Buttermilk-fried thigh, hot honey, slaw, dill pickle, toasted brioche.</p>
+          </div>
+          <span class="price">Rs 1,390</span>
+        </li>
+        <li>
+          <div>
+            <h3>Gold Leaf Wagyu</h3>
+            <p>Wagyu patty, 24k gold leaf, brie, black garlic jam, rocket. Limited daily.</p>
+          </div>
+          <span class="price">Rs 3,990</span>
+        </li>
+      </ul>
+      <p class="menu__note">Every burger comes with fries salted to order.</p>
+    </div>
+  </section>
+
+  <!-- CRAFT -->
+  <section class="craft" id="craft" aria-labelledby="craft-title">
+    <div class="wrap">
+      <h2 id="craft-title" class="craft__quote">We make fewer things, and we make them slowly enough to taste.</h2>
+      <dl class="craft__facts">
+        <div>
+          <dt>Beef</dt>
+          <dd>Ground in the kitchen every morning, never frozen.</dd>
+        </div>
+        <div>
+          <dt>Brioche</dt>
+          <dd>Baked fresh before we open, gone by close.</dd>
+        </div>
+        <div>
+          <dt>Cheese</dt>
+          <dd>Melted under a steam dome, one order at a time.</dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- VISIT / ORDER -->
+  <section class="visit" id="visit" aria-labelledby="visit-title">
+    <div class="wrap visit__grid">
+      <div>
+        <h2 id="visit-title" class="h2">Hungry now?</h2>
+        <p class="visit__lead">Order for pickup or delivery. Your burger leaves the grill about twelve minutes later.</p>
+        <div class="visit__cta">
+          <a class="btn" href="https://wa.me/920000000000" rel="noopener">Order on WhatsApp</a>
+          <a class="link" href="tel:+920000000000">Call the kitchen</a>
+        </div>
+      </div>
+      <dl class="visit__info">
+        <div><dt>Find us</dt><dd>12 Gold Street, Main Boulevard<br>Lahore</dd></div>
+        <div><dt>Open</dt><dd>Daily, 12 pm to 2 am</dd></div>
+        <div><dt>Phone</dt><dd>+92 000 0000000</dd></div>
+      </dl>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <span class="wordmark">Aurum</span>
+  <small>© 2026 Aurum Burger House</small>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
